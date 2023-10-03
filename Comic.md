@@ -35,8 +35,9 @@
 
 ![สกรีนช็อต 2023-10-03 191206](https://github.com/TeetatB/ProjectGroup5/assets/141809740/d0711239-5999-49f8-8749-ff53837b4305)
 
-![สกรีนช็อต 2023-10-03 191137](https://github.com/TeetatB/ProjectGroup5/assets/141809740/30766
+![สกรีนช็อต 2023-10-03 191137](https://github.com/TeetatB/ProjectGroup5/assets/141809740/30766f15-71c4-4c14-980f-ee9d7b1fd9eb)
+
 
 ![สกรีนช็อต 2023-10-03 191240](https://github.com/TeetatB/ProjectGroup5/assets/141809740/34c52a2d-29dd-460c-9a66-09aac08d4b18)
-f15-71c4-4c14-980f-ee9d7b1fd9eb)
+
 
