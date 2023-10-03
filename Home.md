@@ -1,0 +1,2 @@
+Co-mic1
+![](https://o365cmu-my.sharepoint.com/personal/raffan_vanidris_cmu_ac_th/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fraffan%5Fvanidris%5Fcmu%5Fac%5Fth%2FDocuments%2Fmodelprojectgame%2Fbackgroud%2FBack%20%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1%2F%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%201%20draf1%2Ejpg&parent=%2Fpersonal%2Fraffan%5Fvanidris%5Fcmu%5Fac%5Fth%2FDocuments%2Fmodelprojectgame%2Fbackgroud%2FBack%20%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A1)
