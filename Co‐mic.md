@@ -67,3 +67,5 @@ Project manager/Art director
 Tester/Programmer
 ![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/53acc1a2-9811-44ea-9964-87f203325cdd)
 
+## Competitive atmosphere
+ในวันนำเสนอเกม มีเพื่อนๆมาเล่นเกมและได้รอยยิ้มบวกความหัวร้อนเล็กน้อยจากการเล่นพร้อมได้รับคำติชมของอาจารย์ที่สามารถนำไปประยุคใช้ในงานต่อไปได้
