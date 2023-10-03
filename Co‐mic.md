@@ -1,4 +1,4 @@
-## **Comic**
+## **CO-MIC**
 
 ![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/55f6ac5d-cddb-4cda-bbcd-1de8f99f2a14)
 
@@ -23,7 +23,7 @@
 ![สกรีนช็อต 2023-10-03 190909](https://github.com/TeetatB/ProjectGroup5/assets/141809740/7eb11ac3-50d8-485a-9bd8-8001d0980d23)
 
 
-## Game play
+## GAME PLAY
 ![สกรีนช็อต 2023-10-03 190337](https://github.com/TeetatB/ProjectGroup5/assets/141809740/6b348766-3ecd-43a0-8b95-b5b25f68e32e)
 
 หน้า Menu ที่จะมีปุ่ม
