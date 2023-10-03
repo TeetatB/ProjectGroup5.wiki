@@ -12,6 +12,16 @@
 
 ## TUTORIAL
 
+
+ในการเรียนเกี่ยวกับ Machine-learning เราได้ประยุคมาใช้กับระบบการเล่นเกมโดย
+* ยิงบนคือการยกแขนขวาเฉียงขึ้น
+* ยิกกลางคือแขนอยู่ตรงกลางแนวระดับ
+* ยิงล่างคือเล็งเขียนเฉียงลงข้างล่าง
+* ท่าไม้ตายให้ทำทท่าพญานกกางปีก
+
+![สกรีนช็อต 2023-10-03 201217](https://github.com/Arthinan660610807/Machine-learning/assets/141809740/7c7a1f0c-d967-4fa9-bf62-622b86a655dd)
+
+
 ![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/8603a85f-6cbe-41c5-bb91-0f189e64454f)
 ![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/f8ba562e-3d2f-4c67-b390-f69d0b7e8671)
 ![สกรีนช็อต 2023-10-03 190138](https://github.com/TeetatB/ProjectGroup5/assets/141809740/48f6fc19-f8bd-4b8a-9d42-523a09bd05f9)
