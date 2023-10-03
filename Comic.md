@@ -37,7 +37,33 @@
 
 ![สกรีนช็อต 2023-10-03 191137](https://github.com/TeetatB/ProjectGroup5/assets/141809740/30766f15-71c4-4c14-980f-ee9d7b1fd9eb)
 
-
 ![สกรีนช็อต 2023-10-03 191240](https://github.com/TeetatB/ProjectGroup5/assets/141809740/34c52a2d-29dd-460c-9a66-09aac08d4b18)
 
+และเมื่อ score ถึงจุดที่กำหนดจะชนะด่านนั้นในทางกลับกันถ้าเลือดหมดถือว่าแพ้ในด่านนั้น
+
+![สกรีนช็อต 2023-10-03 192342](https://github.com/TeetatB/ProjectGroup5/assets/141809740/bb9ae2e0-7c42-4a9e-8db9-bbee779b3ee3)
+
+![สกรีนช็อต 2023-10-03 192303](https://github.com/TeetatB/ProjectGroup5/assets/141809740/4c26913f-e063-4ea5-bec3-e63cd8cd4ea3)
+
+
+Credit page
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/6cbd73d5-70c2-4562-b16d-44ec0a75d0c2)
+
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/17cb9257-d457-4eb0-885a-5bffac42d554)
+
+## DEVELOPER
+Tester/Programmer
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/778b8da2-1621-4b79-8153-1c9dcf22e66c)
+ 
+
+Art director
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/0bad3201-b167-4c59-bf33-d0d35654b2de)
+
+
+Project manager/Art director
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/381151cd-ab2e-4a08-8ccf-f4d330b448c0)
+
+
+Tester/Programmer
+![image](https://github.com/TeetatB/ProjectGroup5/assets/141809740/53acc1a2-9811-44ea-9964-87f203325cdd)
 
